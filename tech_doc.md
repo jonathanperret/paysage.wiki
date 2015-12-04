@@ -5,7 +5,7 @@
 ## viewer loads page
 
 ```
->  viewer                 viewer browser                  server
+   viewer                 viewer browser                  server
       |--- open page --------->|                            |
       |                        |--- playground up (plgnd) ->|
       |                        |<- playground full update --|
@@ -14,28 +14,32 @@
 
 ## programmer loads page
 
->  programmer               browser                       server
+```
+  programmer               browser                       server
       |--- open page --------->|                            |
       |                        |--- programmer up --------->|
       |                        |<-- object full update------|
       |<- show code ids list --|                            |
+```
 
 ## programmer selects code to edit
 
->  programmer                browser                      server
+```
+   programmer                browser                      server
       |---- click code id ---->|
       |                        |--- request code ---------->|
       |                        |<----- source code ---------|
       |<- show code in editor -|
-
+```
 ## programmer pushes updated code
 
->  programmer          programmer browser                 server           viewer browser    other programmer browser
+```
+  programmer          programmer browser                 server           viewer browser    other programmer browser
       |--- click  "click" ---->|                            |                    |                     |
       |                        |---- code update (cd) ----->|                    |                     |
       |                        |                            |- code update(cd) ->|                     |
       |                        |<--- object full update ----|----------- object full update ---------->|
-
+```
 
 
 ## Socket IO ids
