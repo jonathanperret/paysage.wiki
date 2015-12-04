@@ -2,10 +2,10 @@
 
 ## Sequence diagram per use cases
 
-## viewer loads page
+## Renderer (playground) loads page
 
 ```
-   viewer                 viewer browser                  server
+   renderer                browser                       server
       |--- open page --------->|                            |
       |                        |--- playground up (plgnd) ->|
       |                        |<- playground full update --|
@@ -15,7 +15,7 @@
 ## programmer loads page
 
 ```
-  programmer               browser                       server
+  programmer                browser                      server
       |--- open page --------->|                            |
       |                        |--- programmer up --------->|
       |                        |<-- object full update------|
@@ -34,7 +34,7 @@
 ## programmer pushes updated code
 
 ```
-  programmer          programmer browser                 server           viewer browser    other programmer browser
+  programmer           programmer browser                server         renderer browsers     other programmer browsers
       |--- click  "click" ---->|                            |                    |                     |
       |                        |---- code update (cd) ----->|                    |                     |
       |                        |                            |- code update(cd) ->|                     |
