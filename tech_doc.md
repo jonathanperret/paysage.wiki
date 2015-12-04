@@ -4,11 +4,13 @@
 
 ## viewer loads page
 
-`>  viewer                 viewer browser                  server`
-      `|--- open page --------->|                            |`
-      `|                        |--- playground up (plgnd) ->|`
-      `|                        |<- playground full update --|`
-      `|<-- renders creatures---|                            |`
+```
+>  viewer                 viewer browser                  server
+      |--- open page --------->|                            |
+      |                        |--- playground up (plgnd) ->|
+      |                        |<- playground full update --|
+      |<-- renders creatures---|                            |
+```
 
 ## programmer loads page
 
