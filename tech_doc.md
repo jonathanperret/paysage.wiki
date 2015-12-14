@@ -48,17 +48,19 @@ The id and the list of members of the data object should be self explanatory.
 
 ### code update
 
-* emitter: public/programmer.js
+* emitter: public/programmerjs/receptiontransmission.js
 * receivers: public/paysagerenderer.js app.js
 * data
-    * playgroundId
-    * codeId
-    * code
+    {playgroundId: playgroundid,
+    objectId: objectid, 
+    mediatype: mediatype,
+    client: client,
+    code: code}
 
 ### objects full update
 
 * emitter: app.js
-* receivers: public/programmer.js
+* receivers: public/programmerjs/receptiontransmission.js
 * data
     * playgroundId
     * objectIds
@@ -70,7 +72,7 @@ See `code update`.
 * emitter: app.js
 * receivers: public/paysagerenderer.js
 * data
-    * key is codeId, value is code
+    {ObjectId: code}
 
 ### playground up
 
@@ -81,14 +83,14 @@ See `code update`.
 
 ### programmer up
 
-* emitter: public/programmer.js
+* emitter: public/programmerjs/receptiontransmission.js
 * receiver: app.js
 * data (flat)
     * playgroundId
 
 ### request code
 
-* emitter: public/programmer.js
+* emitter: public/programmerjs/receptiontransmission.js
 * receiver: app.js
 * data
     * playgroundId
@@ -97,7 +99,7 @@ See `code update`.
 ### source code
 
 * emitter: app.js
-* receivers: public/programmer.js
+* receivers: public/programmerjs/receptiontransmission.js
 * data
     * playgroundId
     * objectId
