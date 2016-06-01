@@ -1,6 +1,4 @@
-# Technical Documentation
-
-## Sequence diagram per use cases
+# Sequence diagram per use cases
 
 ## Renderer (playground) loads page
 
