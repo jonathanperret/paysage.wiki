@@ -15,9 +15,8 @@ This workshop use a dedicated, simplified creature programmer and a specially cr
 
 Non multi-screen aware sketches just ignore these values, multi-screens aware sketches can use them is they are defined to offset the zone they are rendering.
 
-On this workshop, we also preload a first, background sketch that evoke the passage of the day by slightly changing colors, to avoid a blank background. We load it manually using the standard programmer: 
-
-Here are the URLs used for the Futur en Seine workshop:
+On this workshop, we also preload a first, background sketch that evoke the passage of the day by slightly changing colors, to avoid a blank background. We load it manually using the standard programmer: http://www.paysage.xyz/playground/creaturesfutur/programmer
+As this sketch is one of the examples, it's easy to load it during the set up.
 
 For the computers used by the participants to code their creatures, we load a dedicated programmer full screen:
 http://www.paysage.xyz/workshop/creaturefutur?hasplaygroundlink=no
