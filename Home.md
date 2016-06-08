@@ -1,3 +1,5 @@
 # Paysage
 
-* [Technical Documentation](tech_doc)
+* [Technical Documentation](Technical Documentation)
+
+* [Workshops](Workshops)
