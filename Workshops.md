@@ -1,11 +1,12 @@
 You can use Paysage as a platform for live coding workshops.
 
-![](https://github.com/FeteCodeCreatif/creature/raw/master/creature-mini.gif)
 
 The first example is Code Creature, created for the Code Créatures workshop that took place at Pompidou Center during La Fête du Code Créatif (Creative Coding Party/Fest) on November 28th-29th 2015.
 More on the [mini-site](http://fetecodecreatif.github.io) and [on Github](https://github.com/FeteCodeCreatif/creature/blob/master/README.md).
 
-You can go and play with it by opening a [dedicated programmer](http://www.paysage.xyz/workshop/creature). More examples and options are [detailed in the leaflet](https://github.com/FeteCodeCreatif/creature/blob/master/assets/CodeCreatures_Depliant.pdf) (PDF, french).
+![](https://github.com/FeteCodeCreatif/creature/raw/master/creature-mini.gif)
+
+You can go and play with the Creatures by opening a [dedicated Creature programmer](http://www.paysage.xyz/workshop/creature). More examples and options are [detailed in the leaflet](https://github.com/FeteCodeCreatif/creature/blob/master/assets/CodeCreatures_Depliant.pdf) (PDF, french).
 
 ### multi-screen, 360° code creature workshop
 A new, multi-screen version of Code Creatures has been created for Futur en Seine festival, using the big, encircling screens at La Gaité Lyrique's grande salle.
