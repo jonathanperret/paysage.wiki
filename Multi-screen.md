@@ -1,24 +1,31 @@
 #creating multi-screen code objects
 
-This is the recommended way to create Paysage code objects spanning multiple screens on different computer, using different browser windows.
+This is the recommended way to create Paysage code objects spanning multiple screens using *different browser windows on different computers*.
 
-This is entirely managed by the code object, and neither the Paysage server or the Paysage renderer are aware of the multi-screen capabilities.
+This is entirely managed by the code object, and neither the Paysage server or the Paysage renderer are aware of the multi-screen capabilities (or need any modification).
 
 ###Use case 
 Several different computers are connected to several video-projectors or displays, and we want this various screen to act as part of one big single virtual screen.
 
 ###Idea 
-Usually, when you load a Paysage playground, it render a canvas of the size of the browser window, starting at 0,0 and ending at extrenals.canvas.width and externals.canvas.height
+Usually, when you load a Paysage playground, it render a canvas of the size of the browser window, starting at 0,0 and ending at externals.canvas.width and externals.canvas.height
+
+We want the playground to render a part of a larger, virtual canvas.
 
 We are going to:
+
 - pass the height and width of our virtual canvas (cumulative size of all the browser windows we want to open) in the URL fragment of our Paysage playground. It will be the same for all browser windows
+
 - pass different x and y offset to each windows. 
+
 - mask the canvas width and heigh variable locally to make the sketch calculate and draw() over a bigger, virtual canvas.
+
 - offset our view by using the processingJS function translate
 
-For example if we have two computers connected to two contiguous screen of 1920x1080
-first screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=0&y=0 
-second screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1920&y=0 
+For example if we have two computers connected to two contiguous screen of 1920x1080, we load 
+
+on the first computer: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=0&y=0 
+on the second computer: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1920&y=0 
 
 ###Code 
 // setting multiscreen variables
