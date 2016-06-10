@@ -5,7 +5,7 @@ This is the recommended way to create Paysage code objects spanning multiple scr
 This is entirely managed by the code object, and neither the Paysage server or the Paysage renderer are aware of the multi-screen capabilities (or need any modification).
 
 ###Use case 
-Several different computers are connected to several video-projectors or displays, and we want this various screen to act as part of one big single virtual screen.
+Several different computers are connected to several video-projectors or displays. We want these screens to act as one big single virtual screen — with each screen behaving as a zone of the larger virtual canvas.
 
 ###Idea 
 Usually, when you load a Paysage playground, it render a canvas of the size of the browser window, starting at 0,0 and ending at externals.canvas.width and externals.canvas.height
