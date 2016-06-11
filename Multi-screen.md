@@ -1,4 +1,4 @@
-#creating multi-screen code objects
+#Creating multi-screen code objects
 
 This is the recommended way to create Paysage code objects spanning multiple screens using *different browser windows on different computers*.
 
@@ -24,8 +24,12 @@ We are going to:
 
 For example if we have two computers connected to two contiguous screen of 1920x1080, we load 
 
-on the first computer: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=0&y=0 
-on the second computer: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1920&y=0 
+on the first computer connected to the first screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=0&y=0 
+on the second computer connected to the second screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1920&y=0 
+
+on other computers that you want to use to program your code objects, simply open http://www.paysage.xyz/playground/test/programmer
+
+then programme your code objects following this example:
 
 ###Code 
     // setting multiscreen variables
@@ -54,3 +58,12 @@ on the second computer: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1
       fill(0, 220, 120)
       ellipse(0,0,40,40)
     }
+
+###How to keep the screens in sync
+
+####Don't
+use random generator with different seeds (ie. based on clock)
+
+####Do
+use a fixed seed for random generator
+separate the computing from the actual rendering/drawing
