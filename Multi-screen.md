@@ -28,31 +28,29 @@ on the first computer: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=0&
 on the second computer: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1920&y=0 
 
 ###Code 
-// setting multiscreen variables
-// usage: http://www.paysage.xyz/playground/test#w=1000&h=500&x=500&y=250 to render the lower right part of the virtual canvas
-var area = {};
-var width = externals.canvas.width;
-var height = externals.canvas.height;
-// end multiscreen variables
-
-void draw() {
-
-  // multiscreen management
-  window.location.hash
-    .slice(1).split('&').forEach(
-        function(pair){var keyValue=pair.split('='); area[keyValue[0]]=keyValue[1];});
-
-  width = area.w || externals.canvas.width;
-  height = area.h || externals.canvas.height;
-
-  translate(-area.x || 0,-area.y || 0);
-  // end multiscreen management
-
-
-  // let a circle travel through the (virtual) canvas
-  translate(200 + 100 * Math.cos(millis()/800), 200 + 100 * Math.sin(millis() / 750))
-  fill(0, 220, 120)
-  ellipse(0,0,40,40)
-
-
-}
+    // setting multiscreen variables
+    // usage: http://www.paysage.xyz/playground/test#w=1000&h=500&x=500&y=250 to render the lower right part of the virtual canvas
+    var area = {};
+    var width = externals.canvas.width;
+    var height = externals.canvas.height;
+    // end multiscreen variables
+    
+    void draw() {
+    
+      // multiscreen management
+      window.location.hash
+        .slice(1).split('&').forEach(
+            function(pair){var keyValue=pair.split('='); area[keyValue[0]]=keyValue[1];});
+    
+      width = area.w || externals.canvas.width;
+      height = area.h || externals.canvas.height;
+    
+      translate(-area.x || 0,-area.y || 0);
+      // end multiscreen management
+    
+    
+      // let a circle travel through the (virtual) canvas
+      translate(200 + 100 * Math.cos(millis()/800), 200 + 100 * Math.sin(millis() / 750))
+      fill(0, 220, 120)
+      ellipse(0,0,40,40)
+    }
