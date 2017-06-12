@@ -1,13 +1,13 @@
-#Creating multi-screen code objects
+# creating multi-screen code objects
 
 This is the recommended way to create Paysage code objects spanning multiple screens using *different browser windows on different computers*.
 
 This is entirely managed by the code object, and neither the Paysage server or the Paysage renderer are aware of the multi-screen capabilities (or need any modification).
 
-###Use case 
+### Use case 
 Several different computers are connected to several video-projectors or displays. We want these screens to act as one big single virtual screen — with each screen behaving as a zone of the larger virtual canvas.
 
-###Idea 
+### Idea 
 Usually, when you load a Paysage playground, it render a canvas of the size of the browser window, starting at 0,0 and ending at externals.canvas.width and externals.canvas.height
 
 We want the playground to render a part of a larger, virtual canvas.
@@ -31,7 +31,7 @@ on other computers that you want to use to program your code objects, simply ope
 
 then programme your code objects following this example:
 
-###Code 
+### Code 
     // setting multiscreen variables
     // usage: http://www.paysage.xyz/playground/test#w=1000&h=500&x=500&y=250 to render the lower right part of the virtual canvas
     var area = {};
@@ -59,11 +59,11 @@ then programme your code objects following this example:
       ellipse(0,0,40,40)
     }
 
-###How to keep the screens in sync
+### How to keep the screens in sync
 
-####Don't
+#### Don't
 use random generator with different seeds (ie. based on clock)
 
-####Do
+#### Do
 use a fixed seed for random generator
 separate the computing from the actual rendering/drawing
