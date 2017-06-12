@@ -1,6 +1,6 @@
 # Paysage
 
-* [How to code for multi-screen spanning Playgrounds](Multi-screen)
+* [How to code objects that span multi-screen Playgrounds](Multi-screen)
 
 * [Technical Documentation: Sequences diagram and SocketIO IDs](Technical-documentation)
 
