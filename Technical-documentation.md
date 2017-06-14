@@ -17,7 +17,7 @@ The id and the list of members of the data object should be self explanatory.
 
 #### objects full update
 
-* **trigger**: the server receive a _"code update"_ from a Programmer page and must then send a new list to the programmer pages
+* **trigger**: the server receive a `code update` from a Programmer page and must then send a new list to the programmer pages
 * emitter: app.js
 * receivers: public/programmerjs/receptiontransmission.js
 * data
@@ -61,7 +61,7 @@ See `code update`.
 
 #### source code
 
-* **trigger**: the server receive a _"request code"_ message from a Programmer page
+* **trigger**: the server receive a `request code` message from a Programmer page
 * emitter: app.js
 * receivers: public/programmerjs/receptiontransmission.js
 * data
