@@ -40,14 +40,15 @@
 ```
 
 
-## Socket IO ids
+## Socket IO events and messages 
 
 The id and the list of members of the data object should be self explanatory.
 
 ### code update
 
-* emitter: public/programmerjs/receptiontransmission.js
-* receivers: public/paysagerenderer.js app.js
+* **trigger**: an user click on the [Go live!] button to send a new code.
+* emitter: public/programmerjs/receptiontransmission.js (Programmer)
+* receivers: public/paysagerenderer.js app.js (Server)
 * data
     {playgroundId: playgroundid,
     objectId: objectid, 
@@ -57,6 +58,7 @@ The id and the list of members of the data object should be self explanatory.
 
 ### objects full update
 
+* **trigger**: the server receive a _"code update"_ from a Programmer page and must then send a new list to the programmer pages
 * emitter: app.js
 * receivers: public/programmerjs/receptiontransmission.js
 * data
@@ -67,6 +69,7 @@ The id and the list of members of the data object should be self explanatory.
 
 See `code update`.
 
+* **trigger**: 
 * emitter: app.js
 * receivers: public/paysagerenderer.js
 * data
@@ -74,6 +77,7 @@ See `code update`.
 
 ### playground up
 
+* **trigger**: a new Playground is opened in a browser and alert the server that it is up and what is its ID
 * emitter: public/paysagerenderer.js
 * receivers: app.js
 * data (flat)
@@ -81,13 +85,15 @@ See `code update`.
 
 ### programmer up
 
+* **trigger**: a new Programmer is opened in a browser and alert the server that it is up and what Playground it is targeting
 * emitter: public/programmerjs/receptiontransmission.js
 * receiver: app.js
 * data (flat)
     * playgroundId
 
-### request code
+### request code 
 
+* **trigger**: an user click on a code object link from the code object list to get it in their Programmer
 * emitter: public/programmerjs/receptiontransmission.js
 * receiver: app.js
 * data
@@ -96,6 +102,7 @@ See `code update`.
 
 ### source code
 
+* **trigger**: the server receive a _"request code"_ message from a Programmer page
 * emitter: app.js
 * receivers: public/programmerjs/receptiontransmission.js
 * data
