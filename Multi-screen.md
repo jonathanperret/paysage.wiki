@@ -24,12 +24,12 @@ We are going to:
 
 For example if we have two computers connected to two contiguous screen of 1920x1080, we load 
 
-on the first computer connected to the first screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=0&y=0 
-on the second computer connected to the second screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1920&y=0 
+on the first computer connected to the first screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=0&y=0  
+on the second computer connected to the second screen: http://www.paysage.xyz/playground/test#w=3840&h=1080&x=1920&y=0  
 
-on other computers that you want to use to program your code objects, simply open http://www.paysage.xyz/playground/test/programmer
+on the computers that you want to use to program, simply open http://www.paysage.xyz/playground/test/programmer
 
-then programme your code objects following this example:
+then program your code objects following this example:
 
 ### Code 
     // setting multiscreen variables
