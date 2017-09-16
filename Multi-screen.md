@@ -62,8 +62,8 @@ then program your code objects following this example:
 ### How to keep the screens in sync
 
 #### Don't
-use random generator with different seeds (ie. based on clock)
+use random generator with different seeds (ie. based on clock)  
 
 #### Do
-use a fixed seed for random generator
-separate the computing from the actual rendering/drawing
+use a fixed seed for random generator  
+separate the computing from the actual rendering/drawing 
