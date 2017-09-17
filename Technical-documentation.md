@@ -1,7 +1,23 @@
 
 ### Socket IO events and messages 
 
-The id and the list of members of the data object should be self explanatory.
+#### connect (from a Playground)
+
+* **trigger**: a new Playground is opened in a browser and connect to the server, send its ID and client type (renderer).
+* emitter: public/paysagerenderer.js
+* receivers: app.js
+* data
+    {playgroundId: playgroundid,
+    client: client}
+
+#### connect (from a Programmer)
+
+* **trigger**: a new Programmer is opened in a browser and connect the server, send the ID of the playground it is targeting and it client type (programmer).
+* emitter: public/programmerjs/receptiontransmission.js
+* receiver: app.js
+* data
+    {playgroundId: playgroundid,
+    client: client}
 
 #### code update
 
@@ -34,21 +50,7 @@ See `code update`.
 * data
     {ObjectId: code}
 
-#### playground up
 
-* **trigger**: a new Playground is opened in a browser and alert the server that it is up and what is its ID
-* emitter: public/paysagerenderer.js
-* receivers: app.js
-* data (flat)
-    * playgroundId
-
-#### programmer up
-
-* **trigger**: a new Programmer is opened in a browser and alert the server that it is up and what Playground it is targeting
-* emitter: public/programmerjs/receptiontransmission.js
-* receiver: app.js
-* data (flat)
-    * playgroundId
 
 #### request code 
 
@@ -71,42 +73,52 @@ See `code update`.
 
 ## Sequence diagram per use cases
 
-### Renderer (playground) loads page
+# viewer loads page
 
-```
-   renderer                browser                       server
-      |--- open page --------->|                            |
-      |                        |--- playground up (plgnd) ->|
-      |                        |<- playground full update --|
-      |<-- renders creatures---|                            |
-```
-
-### programmer loads page
-
-```
-  programmer                browser                      server
-      |--- open page --------->|                            |
-      |                        |--- programmer up --------->|
-      |                        |<-- object full update------|
-      |<- show code ids list --|                            |
+```text
+viewer                 viewer browser                  server
+  |--- open page --------->|                            |
+  |                        |---------- connect -------->|
+  |                        |<- playground full update --|
+  |<-- renders creatures---|                            |
 ```
 
-### programmer selects code to edit
+# programmer loads page
 
-```
-   programmer                browser                      server
-      |---- click code id ---->|
-      |                        |--- request code ---------->|
-      |                        |<----- source code ---------|
-      |<- show code in editor -|
-```
-### programmer pushes updated code
-
-```
-  programmer           programmer browser                server         renderer browsers     other programmer browsers
-      |--- click  "click" ---->|                            |                    |                     |
-      |                        |---- code update (cd) ----->|                    |                     |
-      |                        |                            |- code update(cd) ->|                     |
-      |                        |<--- object full update ----|----------- object full update ---------->|
+```text
+programmer               browser                       server
+  |--- open page --------->|                            |
+  |                        |---------- connect -------->|
+  |                        |<-------- objects list -----|
+  |<- show code ids list --|                            |
 ```
 
+# programmer chooses code to edit
+
+```text
+programmer                browser                      server
+  |---- click code id ---->|
+  |                        |------ request code ------->|
+  |                        |<----- source code ---------|
+  |<- show code in editor -|
+```
+
+# programmer pushes updated code
+
+```text
+programmer          programmer browser            server                  preview/other clients
+  |--- click "go live" ---->|                       |                               |
+  |                         |---- code update ----->|                               |
+  |                         |                       |------ code update ----------->|
+  |                         |<----------------------+------ objects list ---------->|
+```
+
+# programmer deletes a code
+
+```text
+programmer     programmer browser          server                 preview/other clients
+  |--- click 🗑  ---->|                       |                              |
+  |                  |---- code delete ----->|                              |
+  |                  |                       |----- code delete ----------->|
+  |                  |<----------------------+----- objects list ---------->|
+```
